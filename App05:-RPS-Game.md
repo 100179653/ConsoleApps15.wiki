@@ -34,7 +34,10 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 [[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameClass.png]]
 ## Game Testing
 ### Screen Shots (20 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameStart.PNG]]
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameMiddle.PNG]]
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameComWin.PNG]]
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameHuWin.PNG]]
 ### Game Walkthrough (20 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
