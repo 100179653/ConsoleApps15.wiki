@@ -39,11 +39,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 [[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameComWin.PNG]]
 [[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameHuWin.PNG]]
 ### Game Walkthrough (20 Marks awarded in Testing)
- <iframe width="560" height="315"
-src="https://www.youtube.com/embed/MUQfKFzIOeU" 
-frameborder="0" 
-allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
-allowfullscreen></iframe>
+[[https://www.youtube.com/watch?v=fklqjinm5z8]]
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
