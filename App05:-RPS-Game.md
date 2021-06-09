@@ -43,8 +43,8 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The application should have some form of high-score table to keep track on who is winning overall
+2. The program could ask the human player for their name
+3. The program could ask the player how many rounds would they like to play
+4. The program could have played ambient music whilst it was running
+5. The program could have a feature to add another human player
