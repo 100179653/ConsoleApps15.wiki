@@ -27,7 +27,7 @@ The application should:
       
 As this is a simpler game than App05, students can get 80% by implementing the main features, and a further 20% for adding one advanced feature.
 ## Game Use Case Diagram (20 Marks)
-<p>https://github.com/100179653/ConsoleApps15/blob/master/Pictures/Use%20Case%20Diagram%20for%20App05.png</p>
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/Use%20Case%20Diagram%20for%20App05.png]]
 ## Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
 ## Game Class Diagram (20 marks)
