@@ -39,8 +39,7 @@ As this is a simpler game than App05, students can get 80% by implementing the m
 [[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameComWin.PNG]]
 [[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05GameHuWin.PNG]]
 ### Game Walkthrough (20 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+[[https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App05Demo.mp4]]
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
