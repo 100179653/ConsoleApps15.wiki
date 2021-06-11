@@ -25,16 +25,16 @@ The Application should:
 6. A Mobile Phone App version of the converter
 ## Design: UML Activity Diagram
 ### Stage 1
-![Activity Diagram]()
-### Stage 3
-![Activity Diagram]()
+![Activity Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Activity.png)
 ## Design: UML Class Diagram (10 Marks)
-*The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
+
+![App01 Class Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Class.png)
 This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
 
 ## Console Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen1.png)
+(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen2.png)
+(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen3.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
