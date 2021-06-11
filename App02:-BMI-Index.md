@@ -30,7 +30,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### UML Activity Diagram
 ![Activity Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02Activity.png)
 ### UML Class Diagram (10 Marks)
-!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02Class.png)
+![Class Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02Class.png)
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -49,12 +49,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests (48 Marks)
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
      
-!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT.png)
+![BBT](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT.png)
 
 ## Evaluation (20 Marks)
 
 1. The program can only work using "metric" or "imperial" (without capitals)
-2. The program does not do feet/centimeters for more precision
+2. The program does not do feet/centimetres for more precision
 3. The program immediately ends after use
 4. No option to try again, or back to start
 5. There should be an option to ask you are part of the BAME group before entering info
