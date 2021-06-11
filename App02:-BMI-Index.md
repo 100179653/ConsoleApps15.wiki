@@ -28,9 +28,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Obese Class III | >= 40.0 |
 ## Design
 ### UML Activity Diagram
-![Activity Diagram](https://github.com/100179653/ConsoleApps15/blob/master/ConsoleAppProject/Pictures/App02Activity.png)
+![Activity Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02Activity.png)
 ### UML Class Diagram (10 Marks)
-*The student should add a full class diagram here*
+!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02Class.png)
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
@@ -40,14 +40,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 *Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+![BMI Calculator](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App2Screen1.png)
+!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App2Screen2.png)    
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
-    
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)
