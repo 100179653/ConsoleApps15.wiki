@@ -8,4 +8,4 @@
 3. [App03: Student Marks](https://github.com/100179653/Apps3and4/wiki/App03:-Student-Grades)   
 4. [App04: Social Network](https://github.com/100179653/Apps3and4/wiki/App04:-Social-Network)
 ## Course Work Assessment Part B
-6. [App05: RPS GUI Form](https://github.com/100179653/ConsoleApps15/wiki/App05:-RPS-Game)
+5. [App05: RPS GUI Form](https://github.com/100179653/ConsoleApps15/wiki/App05:-RPS-Game)
