@@ -50,20 +50,34 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*
 #### Black Box Testing for Functionality     
 ![Black Box Testing Part 1](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT.png)
+
 [Test 1]()
+
 [Test 2]()
+
 [Test 3]()
+
 [Test 4]()
+
 [Test 5]()
+
 [Test 6]()
+
 [Test 7]()
+
 [Test 8]()
+
 [Test 9]()
+
 [Test 10]()
+
 [Test 11]()
+
 [Test 12]()
+
 #### Black Box Testing for Boundaries of the BMI 
 ![Black Box Testing Part 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBTPt2.png)
+
 [Test 1](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT1.png)
 
 [Test 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT2.png)
