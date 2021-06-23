@@ -78,29 +78,29 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 #### Black Box Testing for Boundaries of the BMI 
 ![Black Box Testing Part 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBTPt2.png)
 
-[Test 1](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT1.png)
+[Test 1](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT1.PNG)
 
-[Test 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT2.png)
+[Test 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT2.PNG)
 
-[Test 3](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT3.png)
+[Test 3](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT3.PNG)
 
-[Test 4](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT4.png)
+[Test 4](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT4.PNG)
 
-[Test 5](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT5.png)
+[Test 5](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT5.PNG)
 
-[Test 6](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT6.png)
+[Test 6](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT6.PNG)
 
-[Test 7](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT7.png)
+[Test 7](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT7.PNG)
 
-[Test 8](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT8.png)
+[Test 8](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT8.PNG)
 
-[Test 9](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT9.png)
+[Test 9](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT9.PNG)
 
-[Test 10](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT10.png)
+[Test 10](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT10.PNG)
 
-[Test 11](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT11.png)
+[Test 11](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT11.PNG)
 
-[Test 12](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT12.png)
+[Test 12](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT12.PNG)
 
 ## Evaluation (20 Marks)
 
