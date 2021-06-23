@@ -54,6 +54,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 [Test 1]()
 [Test 1]()
 [Test 1]()
+[Test 1]()
+[Test 1]()
+[Test 1]()
+[Test 1]()
 ## Evaluation (20 Marks)
 
 1. The program can only work using "metric" or "imperial" (without capitals)
