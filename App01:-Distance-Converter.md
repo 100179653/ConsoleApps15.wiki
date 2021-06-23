@@ -39,24 +39,24 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments | 
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
+| [01]() | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | ok |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | ok |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | ok |
+| 03 | Miles to Feet | miles = 0.5 | 2640 | 2640 | ok |
+| 04 | Miles to Feet | miles = 0.25 | 1320 | 1320 | ok |
+| 05 | Metres to Miles | metres = 804.67 | 0.5 | 0.5 | ok |
+| 06 | Metres to Miles | metres = 402.335 | 0.25 | 0.25 | ok |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28 | ok |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56 | ok |
+| 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | ok |
+| 09 | Feet to Metres | feet = 32.8084 | 10 | 10.1 | possibly need some less precision |
+| 10 | Feet to Metres | feet = 65.6168 | 20 | 20.2 | same as number 9 |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.0 | ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|
+|:---:|-----|------|------|------|------| 
 | 01 | Invalid distance | miles = 1.0m | Error Message | Error | ok |
 | 02 | Invalid unit | choice = 55 | Error Message | Error | ok |
 | 03 | Invalid number | choice = "miles" | Error Message | Error | ok |
