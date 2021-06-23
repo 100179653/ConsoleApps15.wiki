@@ -28,7 +28,7 @@ The Application should:
 ![Activity Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Activity.png)
 ## Design: UML Class Diagram (10 Marks)
 
-![App01 Class Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Class.png)
+![App01 Class Diagram](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01ClassDiagram.png)
 
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen1.png)
