@@ -33,8 +33,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen1.png)
-!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen2.png)
-!(https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen3.png)
+![Screen Shot](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen2.png)
+![Screen Shot](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App01Screen3.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 ## Testing: Black Box (30 Marks)
