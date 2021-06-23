@@ -51,29 +51,25 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 #### Black Box Testing for Functionality     
 ![Black Box Testing Part 1](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBT.png)
 
-[Test 1]()
+[Test 1/2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB1%2B2.PNG)
 
-[Test 2]()
+[Test 3/4](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB3%2B4.PNG)
 
-[Test 3]()
+[Test 5](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB5.PNG)
 
-[Test 4]()
+[Test 6](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB6.PNG)
 
-[Test 5]()
+[Test 7](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB7.PNG)
 
-[Test 6]()
+[Test 8](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB8.PNG)
 
-[Test 7]()
+[Test 9](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB9.PNG)
 
-[Test 8]()
+[Test 10](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB10.PNG)
 
-[Test 9]()
+[Test 11](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB11.PNG)
 
-[Test 10]()
-
-[Test 11]()
-
-[Test 12]()
+[Test 12](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BB12.PNG)
 
 #### Black Box Testing for Boundaries of the BMI 
 ![Black Box Testing Part 2](https://github.com/100179653/ConsoleApps15/blob/master/Pictures/App02BBTPt2.png)
